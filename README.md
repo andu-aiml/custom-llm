@@ -69,5 +69,5 @@ Gated feed-forward network using SiLU activation
 
 ```bash
 git clone https://github.com/yourusername/llm-from-scratch.git
-cd llm-from-scratch
+cd custom-llm
 pip install -r requirements.txt
